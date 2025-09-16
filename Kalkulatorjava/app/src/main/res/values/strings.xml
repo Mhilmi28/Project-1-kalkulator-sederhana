@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Kalkulator.java</string>
+    <string name="hint">Masukan angka</string>
+    <string-array name="pilOperator">
+        <item>Tambah</item>
+        <item>Kurang</item>
+        <item>Kali</item>
+        <item>Bagi</item>
+        <item>Modulus</item>
+    </string-array>
+    <string name="psnErrorNol">Pembagi tidak boleh angka 0!</string>
+    <string name="tbHitung">Hitung</string>
+
+</resources>
